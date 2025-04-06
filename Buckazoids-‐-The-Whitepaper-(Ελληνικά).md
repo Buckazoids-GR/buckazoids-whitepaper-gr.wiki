@@ -2,6 +2,9 @@
 
 ## Ένα Ψηφιακό Νόμισμα από το 1989... Ξανανακαλύφθηκε το 2025
 
+![WhatsApp Image 2025-04-06 at 15 17 30_3226c81a](https://github.com/user-attachments/assets/997a57e9-3ba8-4edb-9713-d766a24b087b)
+
+
 
 ***
 
@@ -79,3 +82,6 @@ CA: BQQzEvYT4knThhkSPBvSKBLg1LEczisWLhx5ydJipump
 Το ίδιο λογότυπο “₿”. Μεγαλύτερη ιστορία. Μια δεύτερη ευκαιρία για περισσότερους να αγοράσουν "Bitcoin" σε χαμηλή τιμή.
 
 Από τους:
+
+https://x.com/webhogwatrs
+https://x.com/Dev_is_Thugging
