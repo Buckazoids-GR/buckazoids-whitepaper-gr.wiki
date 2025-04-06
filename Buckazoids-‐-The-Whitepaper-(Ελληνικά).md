@@ -83,5 +83,5 @@ CA: BQQzEvYT4knThhkSPBvSKBLg1LEczisWLhx5ydJipump
 
 Από τους:
 
-https://x.com/webhogwatrs
-https://x.com/Dev_is_Thugging
+* https://x.com/webhogwatrs
+* https://x.com/Dev_is_Thugging
